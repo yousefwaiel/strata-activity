@@ -4,12 +4,12 @@ Write your name, then put the letter of each answer between the quotes, like thi
 Check your answers with:  python grade.py
 """
 
-NAME = ""   # your full name, as it is on Canvas
+NAME = "Yousef Waiel"   # your full name, as it is on Canvas
 
 # Q1. Slide "Reinforcement learning"
 #     After each action, what tells a reinforcement learning agent how well it did?
 #       a) the state      b) the reward      c) the list of actions      d) the game speed
-Q1 = ""
+Q1 = "b"
 
 # Q2. Slide "Proximal Policy Optimization (PPO)"
 #     PPO only makes small (clipped) changes to the policy at each update. Why?
@@ -17,12 +17,12 @@ Q1 = ""
 #       b) to save disk space
 #       c) so the game runs 10 times faster
 #       d) because a party only has four characters
-Q2 = ""
+Q2 = "a"
 
 # Q3. Slide "Two networks and an executor"
 #     Which part of STRATA decides where the party goes next?
 #       a) the fight network      b) the executor      c) the route network      d) the plugin
-Q3 = ""
+Q3 = "c"
 
 # Q4. Slide "How the route network chooses"
 #     What happens when the temperature (τ) goes up?
@@ -30,7 +30,7 @@ Q3 = ""
 #       b) the chances get flatter, so the agent tries new places more often
 #       c) every battle gives more EXP
 #       d) the party walks faster
-Q4 = ""
+Q4 = "b"
 
 # Q5. Slide "Progress over the run"
 #     A boss turns the party away because it is too weak. What does STRATA's agent do?
@@ -38,7 +38,7 @@ Q4 = ""
 #       b) skips that boss for the rest of the game
 #       c) fights battles to level up (grinding), then comes back
 #       d) waits for a human to help
-Q5 = ""
+Q5 = "c"
 
 # Q6. README Step 4 (watch KeyChaser play) and slide "How the route network chooses"
 #     Why does KeyChaser get stuck on the FF1 map?
@@ -46,4 +46,4 @@ Q5 = ""
 #       b) it fights too many battles
 #       c) it runs out of potions
 #       d) it walks too slowly
-Q6 = ""
+Q6 = "a"
